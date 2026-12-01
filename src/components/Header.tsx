@@ -18,7 +18,7 @@ export function Header() {
       <div className="topline">
         <div className="container topline-inner">
           <div className="topline-left">
-            <span className="topline-tagline">Thoughtful garment care in South Surrey</span>
+            <span className="topline-tagline">Dry cleaning &amp; wet cleaning in South Surrey, BC</span>
           </div>
           <div className="topline-right">
             <div className="topline-socials" aria-label="Social media">
@@ -62,7 +62,7 @@ export function Header() {
           <Link href="/" className="brand" aria-label="C&K Courtesy Cleaners home" onClick={() => setOpen(false)}>
             <Image
               src={logoImg}
-              alt="C&K Courtesy Cleaners"
+              alt="C&K Courtesy Cleaners logo"
               width={192}
               height={48}
               priority
