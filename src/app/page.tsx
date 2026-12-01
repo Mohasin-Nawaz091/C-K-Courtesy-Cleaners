@@ -22,7 +22,7 @@ import { buildPageMetadata, buildWebPageSchema } from "@/lib/seo";
 const homeTitle =
   "C&K Courtesy Cleaners | Dry Cleaning & Wet Cleaning in South Surrey, BC";
 const homeDescription =
-  "Looking for dry cleaning in South Surrey? C&K Courtesy Cleaners offers 100% water-based wet cleaning, shirt laundry, bridal wear, coats and comforter cleaning at Windsor Square, serving Surrey and White Rock.";
+  "Looking for dry cleaning in South Surrey? C&K Courtesy Cleaners offers water-based wet cleaning, shirt laundry, bridal wear, coats and comforter cleaning at Windsor Square, serving Surrey and White Rock.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: homeTitle,
@@ -108,7 +108,7 @@ export default function HomePage() {
           <div className="intro-aside">
             <Droplets size={27} aria-hidden="true" />
             <p>
-              Water-based cleaning, biodegradable products and carefully
+              Water-based cleaning, specialized products and carefully
               controlled processes for delicate fabrics.
             </p>
           </div>
@@ -175,10 +175,10 @@ export default function HomePage() {
             <em>More about the care.</em>
           </h2>
           <p>
-            Professional wet cleaning uses water, specialized biodegradable
-            detergents and controlled processes rather than conventional dry
-            cleaning solvents. Each garment is still checked individually for
-            fabric, construction and care instructions.
+            Professional wet cleaning uses water, specialized cleaning products
+            and controlled processes rather than conventional dry cleaning
+            solvents. Each garment is still checked individually for fabric,
+            construction and care instructions.
           </p>
           <Link href="/wet-cleaning" className="underlined-link">
             Learn how wet cleaning works{" "}

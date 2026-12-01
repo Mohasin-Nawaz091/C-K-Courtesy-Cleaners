@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | C&K Courtesy Cleaners",
   },
   description:
-    "Looking for dry cleaning in South Surrey? C&K Courtesy Cleaners offers 100% water-based wet cleaning, shirt care, formal wear, coats and comforter cleaning serving South Surrey, Surrey, and White Rock, BC.",
+    "Looking for dry cleaning in South Surrey? C&K Courtesy Cleaners offers water-based wet cleaning, shirt care, formal wear, coats and comforter cleaning serving South Surrey, Surrey, and White Rock, BC.",
   robots: {
     index: true,
     follow: true,

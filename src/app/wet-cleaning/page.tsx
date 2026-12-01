@@ -25,7 +25,7 @@ const faqs = [
   {
     question: "What is professional wet cleaning?",
     answer:
-      "Professional wet cleaning is a garment-cleaning method that uses water, specialized biodegradable detergents, suitable equipment and controlled processes instead of traditional dry-cleaning solvents.",
+      "Professional wet cleaning is a garment-cleaning method that uses water, specialized detergents, suitable equipment and controlled processes instead of traditional dry-cleaning solvents.",
   },
   {
     question: "Is wet cleaning the same as washing at home?",
@@ -136,8 +136,8 @@ export default function WetCleaningPage() {
               <Droplets aria-hidden="true" />
               <h3>Choose the process</h3>
               <p>
-                Use appropriate water-based settings and professional
-                biodegradable cleaning products.
+                Use appropriate water-based settings and specialized
+                professional cleaning products.
               </p>
             </article>
             <article>

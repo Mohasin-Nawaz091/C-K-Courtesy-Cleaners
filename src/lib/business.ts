@@ -27,14 +27,12 @@ export const business = {
   googleSiteVerification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "",
   // Optional GA4 Measurement ID via env var NEXT_PUBLIC_GA_MEASUREMENT_ID (only loaded when configured).
   gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "",
-  // UI social links (placeholder base domains in header until owner confirms official profile URLs).
+  // Populate only with verified official C&K social media profile URLs.
   socials: {
-    facebook: "https://facebook.com",
-    instagram: "https://instagram.com",
-    tiktok: "https://tiktok.com",
+    facebook: "",
+    instagram: "",
+    tiktok: "",
   },
-  // Populate confirmedSocials only with verified C&K profile URLs for Schema.org sameAs.
-  confirmedSocials: [] as string[],
   serviceAreas: [
     "South Surrey",
     "Surrey, BC",
@@ -46,6 +44,7 @@ export const business = {
     "Grandview Heights",
     "Sunnyside",
   ],
+  // Confirm current store hours with ownership before launch.
   hours: [
     {
       days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -66,7 +65,7 @@ export const business = {
   heroImage:
     "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1800&q=85",
   heroImageAlt:
-    "Freshly finished dress shirts and tailored garments hanging at C&K Courtesy Cleaners in South Surrey",
+    "Freshly finished dress shirts and tailored garments hanging on a rack",
 };
 
 export const navItems = [
@@ -106,18 +105,17 @@ export const services: ServiceItem[] = [
   {
     slug: "shirt-cleaning",
     title: "Shirt cleaning & laundry",
-    seoTitle: "Shirt Cleaning & Laundry Service in South Surrey, BC",
+    seoTitle: "Shirt Cleaning & Laundry in South Surrey, BC",
     seoDescription:
-      "Professional shirt cleaning and laundry service in South Surrey and White Rock. Thoughtful care for dress shirts, blouses, collars and cuffs at C&K Courtesy Cleaners.",
+      "Shirt cleaning and laundry service in South Surrey and White Rock. Ask C&K Courtesy Cleaners about dress shirts, blouses, collars and cuffs.",
     eyebrow: "Everyday essentials",
     description:
       "Thoughtful shirt cleaning, collar care and pressing for dress shirts, blouses and everyday workwear.",
     image:
       "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1100&q=85",
-    imageAlt:
-      "Crisp dress shirts on hangers after professional shirt cleaning in South Surrey",
+    imageAlt: "Freshly finished dress shirts hanging neatly on hangers",
     details:
-      "From crisp cotton work shirts to delicate silk and linen blouses, everyday shirt laundry begins with inspecting collars, cuffs, buttons and fabric blends. C&K Courtesy Cleaners uses water-based wet cleaning and finishing tailored to each garment's care label.",
+      "From crisp cotton work shirts to delicate silk and linen blouses, everyday shirt care begins with inspecting collars, cuffs, buttons and care labels. C&K Courtesy Cleaners uses water-based wet cleaning and finishing tailored to each garment.",
     careGuidance:
       "Point out any ink marks, underarm buildup, loose buttons or collar stains when dropping off your shirts so the team can assess them before cleaning.",
     processNote:
@@ -134,7 +132,7 @@ export const services: ServiceItem[] = [
       {
         question: "Do you handle both men's dress shirts and women's blouses?",
         answer:
-          "Yes, you can bring dress shirts, everyday button-downs and blouses for assessment. Delicate fabrics such as silk or fine linen are checked individually against their care labels.",
+          "Dress shirts, everyday button-downs and blouses are among the items you can ask our team about. Delicate fabrics such as silk or fine linen are checked individually against their care labels.",
       },
       {
         question: "Can collars, cuffs and buttons be checked before cleaning?",
@@ -142,9 +140,9 @@ export const services: ServiceItem[] = [
           "Yes. Let the team know about collar buildup, cuff marks or loose buttons at drop-off so we can inspect them before choosing the wash and finishing settings.",
       },
       {
-        question: "How is professional shirt cleaning different from home washing?",
+        question: "How is professional wet-cleaned shirt care different from home washing?",
         answer:
-          "Professional wet cleaning uses measured biodegradable detergents, controlled water temperature and proper pressing equipment to help maintain collar structure and crisp seams.",
+          "Professional wet cleaning uses measured purpose-designed detergents, controlled water temperature and finishing equipment to help maintain collar structure and crisp seams.",
       },
     ],
     relatedSlugs: ["stain-treatment", "coats-jackets", "bridal-formal-wear"],
@@ -152,45 +150,44 @@ export const services: ServiceItem[] = [
   {
     slug: "bridal-formal-wear",
     title: "Bridal & formal wear",
-    seoTitle: "Bridal Gown & Formal Wear Cleaning in South Surrey & Surrey, BC",
+    seoTitle: "Bridal & Formal Wear Cleaning in South Surrey",
     seoDescription:
-      "Careful bridal gown, wedding dress and formal wear cleaning in South Surrey and Surrey, BC. Book a pre-cleaning garment assessment at C&K Courtesy Cleaners.",
+      "Careful bridal gown, wedding dress and formal wear assessment in South Surrey and Surrey, BC. Contact C&K Courtesy Cleaners to confirm suitability.",
     eyebrow: "Special occasions",
     description:
       "Careful assessment and gentle water-based care for wedding dresses, evening gowns, suits and special-occasion garments.",
     image:
       "https://images.unsplash.com/photo-1667580385419-fd00f32b3265?q=80&w=1100&auto=format&fit=crop",
-    imageAlt:
-      "Tailored formal garments prepared for bridal and formal wear cleaning in Surrey BC",
+    imageAlt: "Formal garments hanging cleanly ahead of fabric inspection",
     details:
-      "Wedding dresses, formal gowns, tailored suits and ceremonial attire often combine layered fabrics, lace, beading, silk and delicate linings. Every piece is evaluated individually in person before any cleaning process begins.",
+      "Wedding dresses, formal gowns, tailored suits and ceremonial attire often combine layered fabrics, lace, beading, silk and delicate linings. Every piece should be evaluated individually in person before any cleaning process begins.",
     careGuidance:
       "Avoid spot-scrubbing champagne, food or hemline marks at home, as rubbing delicate silk, satin or tulle can set stains or damage fibres. Bring the garment in with its care label intact.",
     processNote:
-      "We inspect seams, beadwork, trims and hidden sugar or perspiration stains first, then discuss realistic expectations and confirm whether the garment can be safely accommodated.",
+      "We inspect seams, beadwork, trims and hidden marks first, then discuss realistic expectations and confirm whether the garment can be safely accommodated.",
     localContext:
-      "Customers from South Surrey, White Rock, Crescent Beach and Ocean Park trust C&K with occasion wear and formal pieces requiring personal attention.",
+      "Serving customers across South Surrey, White Rock, Crescent Beach and Ocean Park for occasion wear requiring personal assessment.",
     items: [
       "Bridal gowns & wedding dresses — confirm availability",
-      "Evening gowns & bridesmaid dresses",
+      "Evening gowns & bridesmaid dresses — confirm availability",
       "Formal suits, tuxedos & blazers",
-      "Christening & special-occasion attire",
+      "Christening & special-occasion attire — confirm availability",
     ],
     faqs: [
       {
         question: "Can wedding dresses labelled 'dry clean only' be wet cleaned?",
         answer:
-          "Many bridal and formal fabrics respond well to professional wet cleaning, which is effective on water- and sugar-based marks. However, beaded, glued or structured pieces must be inspected in person first.",
+          "Some bridal and formal fabrics respond well to professional wet cleaning, particularly for water- and sugar-based marks. However, beaded, glued or structured pieces must be inspected in person first.",
       },
       {
-        question: "Should I call before bringing in a bridal gown or delicate cultural attire?",
+        question: "Should I call before bringing in a bridal gown or delicate attire?",
         answer:
-          "Yes. Please call 604-538-8231 or visit our Windsor Square store so our team can inspect the fabric, trims and construction before confirming suitability.",
+          "Yes. Please call 604-538-8231 or visit our Windsor Square store so our team can inspect the fabric, trims and construction before confirming availability.",
       },
       {
         question: "When should I bring formal wear in after an event?",
         answer:
-          "Bringing formal garments in promptly helps prevent invisible perspiration, beverage or food residues from oxidizing into darker marks over time.",
+          "Bringing formal garments in promptly helps reduce the chance of invisible perspiration, beverage or food residues setting into darker marks over time.",
       },
     ],
     relatedSlugs: ["stain-treatment", "shirt-cleaning", "coats-jackets"],
@@ -198,7 +195,7 @@ export const services: ServiceItem[] = [
   {
     slug: "coats-jackets",
     title: "Coats & jackets",
-    seoTitle: "Coat & Jacket Cleaning in South Surrey & White Rock, BC",
+    seoTitle: "Coat & Jacket Cleaning in South Surrey",
     seoDescription:
       "Seasonal coat and jacket cleaning in South Surrey and White Rock. Careful assessment for wool coats, trench coats and everyday outerwear at C&K Courtesy Cleaners.",
     eyebrow: "Outerwear",
@@ -206,18 +203,17 @@ export const services: ServiceItem[] = [
       "Considered seasonal cleaning for wool overcoats, trench coats, blazers and everyday jackets.",
     image:
       "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=1100&q=85",
-    imageAlt:
-      "Seasonal coats and outerwear prepared for professional cleaning in South Surrey",
+    imageAlt: "Seasonal coats and jackets arranged neatly on hangers",
     details:
-      "West Coast rain, coastal salt air and winter wear put coats and jackets through heavy use. Because outerwear varies widely in shell fabric, inner lining, interfacing and trim, each coat is reviewed carefully against its care label.",
+      "West Coast rain and seasonal wear put coats and jackets through heavy use. Because outerwear varies widely in shell fabric, inner lining, interfacing and trim, each coat is reviewed carefully against its care label.",
     careGuidance:
       "Empty all pockets, check belts or detachable hoods, and mention rain marks, salt lines along hems or collar oils when dropping off your outerwear.",
     processNote:
       "Following label inspection and spot assessment, coats and jackets are cleaned using controlled moisture and gentle agitation settings to respect lining and drape.",
     localContext:
-      "Ideal for residents across South Surrey, White Rock and Semiahmoo Peninsula refreshing outerwear between rainy seasons or before seasonal storage.",
+      "Convenient for residents across South Surrey, White Rock and the Semiahmoo Peninsula refreshing outerwear between rainy seasons or before seasonal storage.",
     items: [
-      "Wool coats & winter overcoats",
+      "Wool coats & winter overcoats — confirm label",
       "Trench coats & rain jackets",
       "Casual jackets & blazers",
       "Seasonal outerwear — check care labels on drop-off",
@@ -226,12 +222,12 @@ export const services: ServiceItem[] = [
       {
         question: "How often should wool coats and seasonal jackets be cleaned?",
         answer:
-          "Most everyday coats benefit from cleaning at least once per season—especially before spring or summer storage—so trapped moisture, salt and body oils do not settle into fibres.",
+          "Many everyday coats benefit from cleaning at least once per season—especially before spring or summer storage—so trapped moisture, salt and body oils do not settle into fibres.",
       },
       {
         question: "Can salt stains and damp hems from coastal winter weather be treated?",
         answer:
-          "Point out hem marks and salt lines at drop-off. Early attention gives the best chance of lifting residue without stressing wool or lining fabrics.",
+          "Point out hem marks and salt lines at drop-off. Early attention gives the best chance of lifting residue without stressing wool or lining fabrics, though outcomes vary by fabric.",
       },
       {
         question: "Do you clean jackets with leather trim or specialty coatings?",
@@ -244,35 +240,34 @@ export const services: ServiceItem[] = [
   {
     slug: "household-textiles",
     title: "Comforters, quilts & blankets",
-    seoTitle: "Quilt, Comforter & Bedding Cleaning in South Surrey & Surrey, BC",
+    seoTitle: "Comforter & Quilt Cleaning in South Surrey, BC",
     seoDescription:
-      "Comforter, quilt, blanket and household textile cleaning in South Surrey and Surrey, BC. Refresh bulky bedding with gentle water-based care at C&K Courtesy Cleaners.",
+      "Comforter, quilt, blanket and household textile cleaning in South Surrey and Surrey, BC. Ask C&K Courtesy Cleaners about refreshing bulky bedding.",
     eyebrow: "Home comforts",
     description:
       "Gentle, thorough care for comforters, quilts, blankets and household textiles in South Surrey.",
     image:
       "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1100&q=85",
-    imageAlt:
-      "Clean white bedding, comforters and folded blankets cared for in South Surrey BC",
+    imageAlt: "Clean white bedding, comforters and folded blankets",
     details:
-      "Bulky comforters, duvets, quilts and blankets are often too large for home washing machines to rinse and dry evenly. Professional water-based cleaning flushes out household dust, allergens and trapped odours without harsh chemical solvent residue.",
+      "Bulky comforters, duvets, quilts and blankets are often too large for home washing machines to rinse and dry evenly. Professional water-based cleaning allows room for thorough rinsing and drying without solvent odour.",
     careGuidance:
-      "Check the care tag for shell and fill type (down, wool, cotton or synthetic) and inspect for open seams before drop-off so our team can confirm the safest cycle.",
+      "Check the care tag for shell and fill type (down, wool, cotton or synthetic) and inspect for open seams before drop-off so our team can confirm suitability.",
     processNote:
-      "Bedding is assessed for size, fill material and stitching strength, then cleaned and dried carefully to restore loft and freshness.",
+      "Bedding is assessed for size, fill material and stitching strength, then cleaned and dried carefully to help restore loft and freshness.",
     localContext:
       "Convenient drop-off at Windsor Square in South Surrey for homeowners across White Rock, Sunnyside, Morgan Creek and Grandview Heights.",
     items: [
-      "Comforters & duvets",
-      "Quilts & bedspreads",
+      "Comforters & duvets — confirm size & fill",
+      "Quilts & bedspreads — confirm dye stability",
       "Wool, cotton & fleece blankets",
-      "Household linens & table textiles — confirm size & care tag",
+      "Household linens & table textiles — confirm on visit",
     ],
     faqs: [
       {
         question: "Why use professional wet cleaning for comforters and quilts?",
         answer:
-          "Water-based commercial equipment provides room for bulky bedding to rinse cleanly and dry thoroughly, helping avoid clumped fill or trapped chemical odours.",
+          "Water-based commercial equipment provides room for bulky bedding to rinse cleanly and dry thoroughly, helping avoid clumped fill or trapped solvent odours.",
       },
       {
         question: "Are all quilts and heirloom blankets accepted?",
@@ -290,22 +285,21 @@ export const services: ServiceItem[] = [
   {
     slug: "stain-treatment",
     title: "Stain treatment",
-    seoTitle: "Stain Assessment & Garment Care in South Surrey, BC",
+    seoTitle: "Stain Treatment & Assessment in South Surrey",
     seoDescription:
-      "Honest garment stain assessment and fabric-specific treatment in South Surrey and White Rock. Ask C&K Courtesy Cleaners before treating delicate clothing at home.",
+      "Careful garment stain assessment and fabric-specific treatment in South Surrey and White Rock. Ask C&K Courtesy Cleaners before treating delicate clothing at home.",
     eyebrow: "A closer look",
     description:
       "Fabric-first stain assessment and targeted pre-treatment before cleaning begins.",
     image:
       "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1100&q=85",
-    imageAlt:
-      "Careful garment inspection and stain treatment in South Surrey BC",
+    imageAlt: "Hands inspecting garment texture and stitching before treatment",
     details:
       "Every stain reacts differently depending on the fibre, dye stability, age of the mark and whether household stain removers were already applied. We start with an honest, in-person look before recommending treatment.",
     careGuidance:
       "Blot fresh spills gently with a clean dry cloth instead of rubbing or applying hot water, bleach or store-bought stain pens, which can set dye or damage fibres.",
     processNote:
-      "During intake, we identify whether a mark is water-based, tannin, protein or oil-related and choose targeted pre-spotting before controlled wet cleaning.",
+      "During intake, we assess the mark and fabric type and choose targeted pre-spotting before controlled wet cleaning, while noting that no stain removal outcome can be guaranteed.",
     localContext:
       "Available at our South Surrey location on 152 Street for customers across Surrey, White Rock and the Semiahmoo Peninsula.",
     items: [
@@ -318,7 +312,7 @@ export const services: ServiceItem[] = [
       {
         question: "Can every stain be removed completely?",
         answer:
-          "No ethical cleaner can guarantee 100% removal of every stain. Outcomes depend on the substance, fabric dye, age of the mark and any prior home treatment.",
+          "No cleaning method can guarantee every stain will be removed. Outcomes depend on the substance, fabric dye, age of the mark and any prior home treatment.",
       },
       {
         question: "What should I do right after spilling something on a delicate garment?",
@@ -328,7 +322,7 @@ export const services: ServiceItem[] = [
       {
         question: "Why does knowing what caused the stain help?",
         answer:
-          "Sugar, grease, ink and protein stains respond to completely different pre-treatments; sharing what happened helps protect the fabric and dye.",
+          "Sugar, grease, ink and protein stains respond differently during pre-treatment; sharing what happened helps protect the fabric and dye.",
       },
     ],
     relatedSlugs: ["shirt-cleaning", "bridal-formal-wear", "coats-jackets"],
@@ -341,42 +335,42 @@ export const photoPlaceholders = [
     category: "Garment care",
     image:
       "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&q=85",
-    alt: "Neatly pressed white shirts and cotton garments ready for pickup in South Surrey",
+    alt: "Neatly pressed white shirts and cotton garments on hangers",
   },
   {
     label: "Freshly finished clothing",
     category: "Garment care",
     image:
       "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1000&q=85",
-    alt: "Tailored dress shirts hanging cleanly after professional finishing",
+    alt: "Tailored dress shirts hanging in a row",
   },
   {
     label: "Careful fabric handling",
     category: "Process",
     image:
       "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1000&q=85",
-    alt: "Hands inspecting garment texture and stitching before wet cleaning",
+    alt: "Hands inspecting garment texture and stitching",
   },
   {
     label: "Comforters & blankets",
     category: "Household",
     image:
       "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=85",
-    alt: "Clean folded bedding, comforters and household textiles",
+    alt: "Clean folded bedding, comforters and blankets",
   },
   {
     label: "Wardrobe essentials",
     category: "Garment care",
     image:
       "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=1000&q=85",
-    alt: "Row of curated wardrobe garments hung neatly by colour and fabric",
+    alt: "Row of curated wardrobe garments hung neatly by colour",
   },
   {
     label: "A considered clean",
     category: "Process",
     image:
       "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85",
-    alt: "Soft freshly laundered white towels and delicate fabrics",
+    alt: "Soft freshly laundered white towels and fabrics",
   },
 ];
 

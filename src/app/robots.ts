@@ -12,6 +12,5 @@ export default function robots(): MetadataRoute.Robots {
       },
     ],
     sitemap: `${business.website}/sitemap.xml`,
-    host: business.website,
   };
 }

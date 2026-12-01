@@ -141,7 +141,7 @@ export function buildSiteSchemas() {
     name: business.name,
     legalName: business.legalName,
     description:
-      "C&K Courtesy Cleaners provides professional dry cleaning alternatives, 100% water-based wet cleaning, shirt care, formal wear, coat cleaning and comforter care in South Surrey, Surrey, and White Rock, BC.",
+      "C&K Courtesy Cleaners provides water-based wet cleaning and dry-cleaning alternatives for everyday shirts, coats, formal wear and household textiles in South Surrey, Surrey, and White Rock, BC.",
     url: `${business.website}/`,
     logo: `${business.website}/logo.png`,
     image: business.heroImage,
@@ -185,8 +185,9 @@ export function buildSiteSchemas() {
     },
   };
 
-  if (business.confirmedSocials.length > 0) {
-    localBusinessSchema.sameAs = business.confirmedSocials;
+  const verifiedSocials = Object.values(business.socials).filter(Boolean);
+  if (verifiedSocials.length > 0) {
+    localBusinessSchema.sameAs = verifiedSocials;
   }
 
   const websiteSchema = {
@@ -224,18 +225,7 @@ export function buildServiceSchema({
     ...(image ? { image } : {}),
     serviceType: name,
     provider: {
-      "@type": "DryCleaningOrLaundry",
       "@id": `${business.website}/#business`,
-      name: business.name,
-      telephone: business.phoneLink,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: business.streetAddress,
-        addressLocality: business.addressLocality,
-        addressRegion: business.addressRegion,
-        postalCode: business.postalCode,
-        addressCountry: business.country,
-      },
     },
     areaServed: business.serviceAreas.map((area) => ({
       "@type": "Place",

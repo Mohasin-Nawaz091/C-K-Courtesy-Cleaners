@@ -9,7 +9,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { buildPageMetadata, buildWebPageSchema } from "@/lib/seo";
 
-const title = "Dry Cleaning & Garment Care Services | South Surrey, BC";
+const title = "Dry Cleaning & Garment Care Services | South Surrey";
 const description =
   "Explore shirt cleaning, bridal & formal wear, coats & jackets, comforters & blankets, and stain treatment at C&K Courtesy Cleaners in South Surrey, Surrey & White Rock.";
 

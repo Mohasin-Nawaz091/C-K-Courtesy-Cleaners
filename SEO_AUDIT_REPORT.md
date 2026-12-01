@@ -1,106 +1,74 @@
-# Complete SEO Audit & Implementation Report — C&K Courtesy Cleaners
+# Final SEO Quality Assurance & Audit Report — C&K Courtesy Cleaners
 
-**Business:** C&K Courtesy Cleaners  
-**Address:** Unit 139, 1959 152 Street, Surrey, BC V4A 9E3, Canada (Windsor Square Shopping Centre, South Surrey)  
-**Phone:** 604-538-8231  
-**Email:** clean@ckcourtesycleaners.ca  
-**Canonical Domain:** `https://ckcourtesycleaners.ca/`
+**Business Name:** C&K Courtesy Cleaners  
+**Address:** Unit 139, 1959 152 Street, Surrey, BC V4A 9E3, Canada (`Windsor Square Shopping Centre`)  
+**Phone:** `604-538-8231` (`+16045388231`)  
+**Email:** `clean@ckcourtesycleaners.ca`  
+**Canonical Production Domain:** `https://ckcourtesycleaners.ca/`
 
----
-
-## 1. Keyword Map & Search Intent Classification
-
-> Note: No search volumes, keyword difficulty scores, or ranking positions are fabricated. Keywords are grouped by search intent and local relevance based on Google search results, local business listings, and competitor positioning across South Surrey, Surrey, and White Rock.
-
-| Route | Primary Intent | Mapped Keywords & Phrases |
-| :--- | :--- | :--- |
-| `/` | Branded + Local Commercial | `C&K Courtesy Cleaners`, `dry cleaning in South Surrey`, `dry cleaners South Surrey`, `wet cleaning South Surrey`, `dry cleaners Surrey BC`, `dry cleaners near White Rock`, `garment care South Surrey` |
-| `/services/` | Commercial Exploration | `dry cleaning services South Surrey`, `laundry services South Surrey`, `clothing care South Surrey`, `garment cleaning White Rock BC` |
-| `/services/shirt-cleaning/` | Transactional / Service | `shirt cleaning South Surrey`, `shirt laundry service Surrey`, `dress shirt pressing South Surrey`, `blouse cleaning White Rock` |
-| `/services/bridal-formal-wear/` | Transactional / Service | `bridal gown cleaning Surrey`, `wedding dress cleaning South Surrey`, `formal wear cleaning Surrey`, `suit cleaning South Surrey` |
-| `/services/coats-jackets/` | Transactional / Service | `coat and jacket cleaning South Surrey`, `wool coat cleaning Surrey BC`, `outerwear cleaning White Rock` |
-| `/services/household-textiles/` | Transactional / Service | `comforter cleaning South Surrey`, `quilt cleaning Surrey`, `bedding cleaning Surrey`, `blanket cleaning White Rock BC` |
-| `/services/stain-treatment/` | Informational / Service | `stain treatment South Surrey`, `garment stain assessment Surrey BC`, `delicate clothing spot cleaning` |
-| `/wet-cleaning/` | Informational + Commercial | `wet cleaning South Surrey`, `professional wet cleaning Surrey BC`, `water-based dry cleaning alternative`, `Miele wet cleaning South Surrey` |
-| `/about/` | Branded / Trust | `C&K Courtesy Cleaners history`, `C & K Courtesy Cleaners South Surrey`, `C&K Canada`, `Windsor Square dry cleaners since 1990` |
-| `/reviews/` | Branded / Social Proof | `C&K Courtesy Cleaners reviews`, `South Surrey wet cleaners reviews`, `White Rock garment care feedback` |
-| `/contact/` | Local Navigational | `C&K Courtesy Cleaners address`, `C&K Courtesy Cleaners phone`, `dry cleaners 152 Street Surrey`, `dry cleaners Windsor Square South Surrey` |
-| `/gallery/` | Branded / Visual | `C&K Courtesy Cleaners gallery`, `garment care South Surrey` |
-| `/guides/` & `/guides/[slug]/` | Informational / Topical Authority | `wet cleaning vs dry cleaning`, `how to care for delicate clothing in South Surrey`, `prepare wedding dress for cleaning`, `care for coats and jackets`, `clean and store quilts and comforters` |
+> **Disclaimer:** Search engine rankings, click-through rates, and live Google indexing status are not guaranteed and have not been claimed. Only verified codebase checks, static build outputs, and documented business data are reported below.
 
 ---
 
-## 2. Pages Optimized & Added
+## 1. Completed and Verified Changes
 
-1. **Homepage** (`src/app/page.tsx`) — Updated H1 (`Professional Dry Cleaning & Wet Cleaning in South Surrey.`), unique SEO title/description, canonical URL, `WebPage` schema, `next/image` hero (`priority`), wet-feature & story `<Image>` tags, links to all 5 services, featured local reviews, featured garment-care guides, and full NAP/hours summary.
-2. **About** (`src/app/about/page.tsx`) — Unique title/description, canonical `/about/`, breadcrumbs (`Breadcrumbs` + `BreadcrumbList`), documented 1990 founding & 2003 100% wet-cleaning transition, internal links to services, wet cleaning, reviews, and guides.
-3. **Services Overview** (`src/app/services/page.tsx`) — Unique metadata, canonical `/services/`, breadcrumbs, `WebPage` schema, links to all 5 services, `/wet-cleaning`, `/guides`, and `/contact`.
-4. **Individual Service Pages** (`src/app/services/[slug]/page.tsx`) — Expanded from thin 1-paragraph pages into comprehensive service guides containing: descriptive H1, local South Surrey/White Rock context, confirmed item lists, fabric & care guidance, cleaning process overview, service-specific FAQs, related service cards, `Service` + `FAQPage` + `WebPage` + `BreadcrumbList` JSON-LD, and `next/image` hero images.
-5. **Wet Cleaning** (`src/app/wet-cleaning/page.tsx`) — Unique metadata, canonical `/wet-cleaning/`, breadcrumbs, `Service` + `FAQPage` + `WebPage` JSON-LD, FAQ accordion, and link to the wet-cleaning comparison guide.
-6. **Gallery** (`src/app/gallery/page.tsx` & `src/components/Gallery.tsx`) — Unique metadata, canonical `/gallery/`, breadcrumbs, and conversion from CSS `background-image` divs to Next.js `<Image>` tags with descriptive `alt` text and lazy loading.
-7. **Reviews** (`src/app/reviews/page.tsx`) — Unique metadata, canonical `/reviews/`, breadcrumbs, transparent customer review attribution note, and Google listing link (with **no** unverified `AggregateRating` or `Review` schema).
-8. **Contact & Location** (`src/app/contact/page.tsx`) — Unique metadata, canonical `/contact/`, breadcrumbs, exact NAP, opening hours, Windsor Square & Semiahmoo Peninsula service area block, Google Maps link, and embedded Google Map.
-9. **Privacy Policy** (`src/app/privacy-policy/page.tsx`) — Unique metadata, canonical `/privacy-policy/`, breadcrumbs, `WebPage` schema, and accurate notice regarding static form/email behaviour and embedded maps.
-10. **New Local Content Hub (`/guides/` & `/guides/[slug]/`)** — Added 5 researched, non-thin garment-care guides (`src/lib/guides.ts`, `src/app/guides/page.tsx`, `src/app/guides/[slug]/page.tsx`) with `Article` + `WebPage` + `BreadcrumbList` JSON-LD and natural links to service pages.
+### Business Information & Claim Hygiene
+- **Consistent NAP:** Standardized `C&K Courtesy Cleaners`, `Unit 139, 1959 152 Street, Surrey, BC V4A 9E3, Canada`, `604-538-8231`, and `clean@ckcourtesycleaners.ca` across `src/lib/business.ts`, `src/app/layout.tsx`, `src/app/page.tsx`, `src/components/Footer.tsx`, `src/app/contact/page.tsx`, and `DryCleaningOrLaundry` JSON-LD.
+- **Consistent Opening Hours:** Synchronized opening hours (`Monday – Friday: 8:00 AM – 6:00 PM`, `Saturday: 10:00 AM – 2:00 PM`, `Sunday & Statutory holidays: Closed`) across `src/lib/business.ts`, `src/app/page.tsx`, `src/app/contact/page.tsx`, and `openingHoursSpecification` in `src/lib/seo.ts`.
+- **Generic Social Links Removed:** Cleared generic placeholder URLs (`facebook.com`, `instagram.com`, `tiktok.com`) from `src/lib/business.ts`, updated `src/components/Header.tsx` to render social icons only when verified URLs exist, and restricted `sameAs` in JSON-LD to verified profile URLs.
+- **Unsupported Claims Removed:** Removed unverified claims (such as `"biodegradable"` detergent claims and `"100% water-based"` generalizations) while preserving documented historical milestones (`1990` founding, `2003` wet-cleaning transition) and explicit availability confirmation notices on service pages.
 
----
+### Keyword Mapping & On-Page Optimization (All 19 Static Pages)
+- **Homepage (`/`)**: Primary `<h1>` (*"Professional Dry Cleaning & Wet Cleaning in South Surrey."*) targeting branded + primary local dry-cleaning and wet-cleaning intent, with links to services, wet cleaning, customer reviews, guides, and Windsor Square contact info.
+- **Core Pages**:
+  - `/about/` — Brand story, 1990/2003 wet-cleaning milestones, and South Surrey/White Rock context.
+  - `/services/` — Garment & textile care hub linking all 5 services, wet cleaning, and guides.
+  - `/wet-cleaning/` — Wet cleaning process overview, FAQs, and comparison guide link.
+  - `/gallery/` — Visual garment-care gallery with descriptive `alt` text.
+  - `/reviews/` — Featured customer stories with source context and Google listing link (no fabricated schema).
+  - `/contact/` — Full NAP, opening hours, service area summary, Google Maps directions, and embedded map.
+  - `/privacy-policy/` — Static privacy notice covering email/phone enquiries and embedded Google Maps.
+- **Service Pages (`/services/[slug]/`)**: Expanded all 5 existing service routes (`shirt-cleaning`, `bridal-formal-wear`, `coats-jackets`, `household-textiles`, `stain-treatment`) with unique intent, confirmed/confirmable item lists, care notes, process explanations, FAQs, and related service links.
+- **Garment Care Guides (`/guides/` & `/guides/[slug]/`)**: Added 5 local educational guides (`wet-cleaning-vs-dry-cleaning`, `caring-for-delicate-clothing`, `preparing-formal-and-bridal-wear`, `caring-for-coats-and-jackets`, `cleaning-and-storing-quilts-comforters`) linking naturally to service pages.
 
-## 3. Technical SEO Improvements
-
-- **Central Metadata & Canonical Engine (`src/lib/seo.ts`)**: All routes export unique `title`, `description`, `alternates.canonical` (consistently matching `trailingSlash: true`), `robots` (`max-image-preview:large`, `max-snippet:-1`), Open Graph (`locale: "en_CA"`, image dimensions), and Twitter Card (`summary_large_image`) metadata.
-- **Sitemap (`src/app/sitemap.ts`)**: Updated with `export const dynamic = "force-static"`, trailing-slash canonical URLs, and all 19 routes (core pages, 5 service pages, `/guides`, and 5 guide pages).
-- **Robots (`src/app/robots.ts`)**: Static `robots.txt` allowing crawling of `/` and pointing to `https://ckcourtesycleaners.ca/sitemap.xml`.
-- **Breadcrumbs (`src/components/Breadcrumbs.tsx`)**: Added accessible HTML `<nav aria-label="Breadcrumb">` paired with Schema.org `BreadcrumbList` on all inner pages.
-- **Image SEO & Core Web Vitals**:
-  - Replaced CSS `background-image` blocks in `HomePage`, `ServiceCard`, `Gallery`, and `ServiceDetail` with semantic Next.js `<Image>` elements with descriptive `alt` attributes, `sizes`, `priority` on above-the-fold hero images, and lazy loading below the fold.
-  - Optimized `assets/fabricgreen.jpg` from **2,532,430 bytes (2.53 MB)** down to **56,951 bytes (56.9 KB)** (`1800x600`) to protect LCP and mobile bandwidth across all pages.
-  - Removed duplicate render-blocking Google Fonts `@import` from `src/app/globals.css`, relying solely on `next/font/google` (`display: "swap"`) in `src/app/layout.tsx`.
-- **Search Console & Analytics Readiness**: Added support for `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` and optional `NEXT_PUBLIC_GA_MEASUREMENT_ID` in `src/lib/business.ts`, `src/app/layout.tsx`, and `.env.example` without fabricating tokens.
-
----
-
-## 4. Structured Data Implemented
-
-- **Site-wide (`src/app/layout.tsx` -> `buildSiteSchemas`)**:
-  - `DryCleaningOrLaundry` (`@id: https://ckcourtesycleaners.ca/#business`) with verified NAP, phone, email, Google Maps link, Windsor Square geo coordinates (`49.0375, -122.8017`), `areaServed` (South Surrey, Surrey, White Rock, Semiahmoo Peninsula, Ocean Park, Crescent Beach, Morgan Creek, Grandview Heights, Sunnyside), `openingHoursSpecification`, and `OfferCatalog` linking all 5 services. Generic placeholder social URLs are intentionally excluded from `sameAs` until confirmed.
-  - `WebSite` (`@id: https://ckcourtesycleaners.ca/#website`).
-- **Per-Page Schemas**:
-  - `WebPage` on every route.
-  - `BreadcrumbList` on all inner routes.
-  - `Service` + `FAQPage` on `/wet-cleaning/` and all `/services/[slug]/` pages.
-  - `Article` on all `/guides/[slug]/` pages.
-- **Compliance Check**: Zero `AggregateRating` or `Review` schema added for unverified testimonials.
+### Technical SEO, Performance & Structured Data Validation
+- **Metadata & Canonicals:** Verified `19` unique `<title>` tags, `19` unique `<meta name="description">` tags, `19` matching trailing-slash `<link rel="canonical">` tags, Open Graph (`en_CA`), and Twitter Card metadata across all exported pages.
+- **Indexability, Sitemap & Robots:** All `19` pages are indexable (`0` unexpected `noindex` tags). `out/sitemap.xml` lists all `19` canonical URLs and every URL maps to a built HTML file. `out/robots.txt` allows `/` and references `https://ckcourtesycleaners.ca/sitemap.xml` (non-standard `Host:` line removed).
+- **Breadcrumbs & Internal Links:** Added accessible `<nav aria-label="Breadcrumb">` + `BreadcrumbList` JSON-LD across inner routes; `0` broken internal links found across all `19` exported HTML pages.
+- **Image SEO & Asset Optimization:** Converted `HomePage`, `ServiceCard`, `Gallery`, and `ServiceDetail` visuals to Next.js `<Image>` with `alt` attributes (`0` images missing `alt` in static output). Resized `assets/fabricgreen.jpg` from `2,532,430` bytes (`7500x2500`) to `56,951` bytes (`1800x600`) and removed duplicate render-blocking Google Fonts CSS `@import`.
+- **Structured Data (`application/ld+json`):** Validated JSON syntax on all `19` pages. Each page renders exactly `1` `DryCleaningOrLaundry` schema (`@id: https://ckcourtesycleaners.ca/#business`) + `WebSite` + `WebPage`, with `Service` references using `@id` (zero duplicate business schemas), `FAQPage` on `/wet-cleaning/` and `/services/[slug]/`, `Article` on `/guides/[slug]/`, and `0` unverified `AggregateRating` or `Review` schemas.
+- **Verification Commands Passed:**
+  - `npm run typecheck` (`tsc --noEmit`): passed (`exit 0`).
+  - `npm run build` (`next build --webpack`): passed (`exit 0`, 23 static routes/assets exported).
 
 ---
 
-## 5. Local SEO Improvements
+## 2. Items Requiring Business-Owner Confirmation
 
-- Standardized NAP (`C&K Courtesy Cleaners`, `Unit 139, 1959 152 Street, Surrey, BC V4A 9E3, Canada`, `604-538-8231`) across Footer, Contact page, Homepage visit card, Service pages, and `DryCleaningOrLaundry` JSON-LD.
-- Added natural local geographic context across South Surrey, White Rock, Semiahmoo Peninsula, Ocean Park, Crescent Beach, Morgan Creek, Grandview Heights, and Sunnyside without creating doorway location pages.
-- Prominent Google Maps directions links and embedded map on `/contact/`.
-
----
-
-## 6. Remaining Issues & Items Requiring Business-Owner Confirmation
-
-1. **Opening Hours Discrepancy**: `src/app/contact/page.tsx` currently displays **Monday–Friday 8:00 AM – 6:00 PM, Saturday 10:00 AM – 2:00 PM, Sunday & Statutory holidays Closed** (as updated by the repository owner), whereas historical web search results for `ckcourtesycleaners.ca` showed **Monday Closed, Tuesday–Friday 9:00 AM – 5:00 PM, Saturday 10:00 AM – 4:00 PM**. Confirm the exact current schedule and ensure Google Business Profile matches the website 100%.
-2. **Google Business Profile Review URL (`reviewsUrl`)**: `src/lib/business.ts` currently has `reviewsUrl: ""`. Add the direct Google Business Profile review link and confirm whether the 9 featured customer testimonials (`customerReviews`) match verified GBP reviews before launch.
-3. **Social Media URLs (`socials` & `confirmedSocials`)**: Header social icons currently point to `https://facebook.com`, `https://instagram.com`, and `https://tiktok.com`. Provide the official C&K profile URLs (or remove unused icons) and add verified URLs to `confirmedSocials` in `src/lib/business.ts` so `sameAs` schema populates accurately.
-4. **Photography Replacement**: Replace temporary remote Unsplash images in `src/lib/business.ts`, `src/lib/guides.ts`, and `src/app/globals.css` with genuine photographs of C&K Courtesy Cleaners' Windsor Square storefront, equipment, and finished garments saved locally under `public/images/` with descriptive filenames.
-5. **Service Availability Confirmation**: Confirm all 5 listed services (especially bridal/wedding gowns, leather-trimmed coats, and large quilts) match current management offerings.
-6. **Canonical Domain & Legacy Redirects**: Site is currently previewed on GitHub Pages (`/C-K-Courtesy-Cleaners/`), while canonical URLs and sitemap point to `https://ckcourtesycleaners.ca/`. Configure DNS, custom domain, HTTPS, and any 301 redirects from legacy URLs before final launch.
-7. **Contact Form Backend & Final Privacy Policy**: `/contact/` currently keeps `<ContactForm />` commented out. Connect a production form endpoint (e.g., Formspree/Resend/API) if desired and have ownership review `/privacy-policy/`.
+1. **Current Opening Hours:** Codebase currently reflects `Monday – Friday: 8:00 AM – 6:00 PM`, `Saturday: 10:00 AM – 2:00 PM`, `Sunday & Statutory holidays: Closed` (set in earlier repo commits). Historical web listings showed `Monday Closed`, `Tuesday – Friday: 9:00 AM – 5:00 PM`, `Saturday: 10:00 AM – 4:00 PM`. Ownership must confirm exact current hours and ensure Google Business Profile matches.
+2. **Confirmed Services & Specialty Items:** Management must confirm current acceptance for all 5 service categories (especially bridal gowns, leather-trimmed coats, and large quilts/comforters).
+3. **Customer Reviews & `reviewsUrl`:** Ownership must verify the 9 entries in `customerReviews` (`src/lib/business.ts`) against real Google Business Profile reviews and supply the direct Google review link in `business.reviewsUrl`.
+4. **Official Social Media Profiles:** Supply verified official profile URLs in `business.socials` (`facebook`, `instagram`, `tiktok` in `src/lib/business.ts`) if active; otherwise icons remain hidden cleanly.
+5. **Store Photography:** Replace temporary remote Unsplash images (`src/lib/business.ts`, `src/lib/guides.ts`, `src/app/globals.css`) with approved local photographs of C&K's premises and work under `public/images/`.
+6. **Coordinates & Business History:** Confirm Windsor Square Shopping Centre coordinates (`49.0375, -122.8017`) and management-approved wording for the 1990 / 2003 company milestones on `/about/`.
+7. **Privacy Policy & Contact Form:** Review `/privacy-policy/` for legal compliance and decide whether to connect a production backend endpoint for `<ContactForm />` on `/contact/`.
 
 ---
 
-## 7. Steps to Submit the Website to Google Search Console
+## 3. Items Requiring Live-Domain Configuration
 
-1. Ensure the site is deployed on its canonical domain (`https://ckcourtesycleaners.ca/`).
-2. Open [Google Search Console](https://search.google.com/search-console) and click **Add property** -> choose **Domain** (`ckcourtesycleaners.ca`) or **URL prefix** (`https://ckcourtesycleaners.ca/`).
-3. If using the **HTML tag** verification method:
-   - Copy the `content` attribute value from `<meta name="google-site-verification" content="..." />`.
-   - Set `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=<token>` in `.env.local` (and in your deployment CI/CD environment variables), rebuild, and redeploy.
-   - Click **Verify** in Google Search Console.
-4. Open **Indexing -> Sitemaps**, enter `sitemap.xml` (full URL: `https://ckcourtesycleaners.ca/sitemap.xml`), and click **Submit**.
-5. Use **URL Inspection** to test `https://ckcourtesycleaners.ca/`, `/services/`, `/wet-cleaning/`, and `/contact/`, then click **Request Indexing**.
-6. Validate structured data on live URLs using [Google Rich Results Test](https://search.google.com/test/rich-results) and [Schema.org Validator](https://validator.schema.org/).
+1. **Canonical Domain & `basePath`:** Currently `next.config.ts` sets `basePath: "/C-K-Courtesy-Cleaners"` when `GITHUB_ACTIONS === "true"` for GitHub Pages preview, while canonicals, `sitemap.xml`, and `robots.txt` target `https://ckcourtesycleaners.ca/`. When deploying to the live custom domain (`ckcourtesycleaners.ca`), ensure `basePath` is `""` (empty) and HTTPS is enforced.
+2. **Legacy URL 301 Redirects:** Configure permanent `301` redirects on the production host/CDN from any legacy `.ca` URLs or `www` / non-HTTPS variants to `https://ckcourtesycleaners.ca/...`.
+3. **Google Search Console Setup & Sitemap Submission:**
+   - Add `https://ckcourtesycleaners.ca/` in Google Search Console.
+   - Set `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` in `.env.local` / hosting CI variables, rebuild, and verify ownership.
+   - Submit `https://ckcourtesycleaners.ca/sitemap.xml` under **Indexing -> Sitemaps** and inspect core URLs.
+4. **Optional Google Analytics 4 (GA4):** Only set `NEXT_PUBLIC_GA_MEASUREMENT_ID` once approved by ownership and disclosed in `/privacy-policy/`.
+5. **Post-Deploy Rich Results Validation:** Run live URLs (`https://ckcourtesycleaners.ca/`, `/services/shirt-cleaning/`, `/wet-cleaning/`, `/guides/wet-cleaning-vs-dry-cleaning/`) through Google's Rich Results Test and Schema.org Validator after DNS propagation.
+
+---
+
+## 4. Remaining Technical Errors
+
+- **Build, TypeScript, and Static Export Checks:** None (`0` TypeScript errors, `0` build errors, `0` broken internal links, `0` missing image `alt` attributes, `0` duplicate titles/descriptions, `0` invalid JSON-LD blocks, `0` generic social links).
+- **Live Server / DNS / Search Console Checks:** Cannot be tested until `https://ckcourtesycleaners.ca/` is pointed to the production deployment (GitHub Pages preview currently serves under `/C-K-Courtesy-Cleaners/`).

@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { buildPageMetadata, buildWebPageSchema } from "@/lib/seo";
 import { business } from "@/lib/business";
 
-const title = "About Us | South Surrey Wet Cleaners Since 1990";
+const title = "About Us | South Surrey Wet Cleaners";
 const description =
   "Learn about C&K Courtesy Cleaners in South Surrey, BC—our local history since 1990, transition to 100% wet cleaning in 2003, and thoughtful garment care serving Surrey and White Rock.";
 

@@ -26,7 +26,7 @@ export function Footer() {
           </Link>
           <p>
             C&amp;K Courtesy Cleaners provides thoughtful dry cleaning
-            alternatives and 100% water-based wet cleaning in South Surrey,
+            alternatives and water-based wet cleaning in South Surrey,
             Surrey, and White Rock, BC.
           </p>
           <span className="footer-note">

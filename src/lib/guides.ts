@@ -24,7 +24,7 @@ export const guides: GarmentGuide[] = [
   {
     slug: "wet-cleaning-vs-dry-cleaning",
     title: "Wet Cleaning vs. Traditional Dry Cleaning: What Is the Difference?",
-    seoTitle: "Wet Cleaning vs. Traditional Dry Cleaning | South Surrey, BC",
+    seoTitle: "Wet Cleaning vs. Traditional Dry Cleaning",
     seoDescription:
       "Compare professional wet cleaning and solvent dry cleaning for wool, silk, formal wear and bedding. Practical garment-care guidance from C&K Courtesy Cleaners in South Surrey.",
     eyebrow: "GARMENT CARE GUIDE · PROCESS",
@@ -49,12 +49,12 @@ export const guides: GarmentGuide[] = [
       {
         heading: "How professional wet cleaning works",
         paragraphs: [
-          "Professional wet cleaning is not the same as running a delicate cycle in a home washer. It relies on computer-controlled commercial equipment, cold or carefully regulated water temperatures, biodegradable conditioners and gentle mechanical action.",
+          "Professional wet cleaning is not the same as running a delicate cycle in a home washer. It relies on computer-controlled commercial equipment, cold or carefully regulated water temperatures, purpose-designed conditioners and gentle mechanical action.",
           "Because water is an effective carrier for sweat, salt, food spills and everyday dust, professional wet cleaning leaves fabrics feeling fresh and soft without solvent odours—provided the garment's dyes, trims and structure are suitable.",
         ],
         bullets: [
           "Measured water levels and low-agitation drum control help protect wool and knitwear.",
-          "Biodegradable conditioners keep natural protein fibres such as silk and wool supple.",
+          "Specialized conditioners help keep natural protein fibres such as silk and wool supple.",
           "Moisture-controlled drying and tension pressing restore tailored drape and collar crispness.",
         ],
       },
@@ -70,7 +70,7 @@ export const guides: GarmentGuide[] = [
   {
     slug: "caring-for-delicate-clothing",
     title: "How to Care for Delicate Clothing, Silk, and Fine Wool in South Surrey",
-    seoTitle: "Caring for Delicate Clothing, Silk & Wool in South Surrey",
+    seoTitle: "Delicate Clothing, Silk & Wool Care in South Surrey",
     seoDescription:
       "Practical tips for storing, wearing and cleaning silk blouses, cashmere sweaters and tailored wool in South Surrey and White Rock.",
     eyebrow: "GARMENT CARE GUIDE · FABRICS",
@@ -114,7 +114,7 @@ export const guides: GarmentGuide[] = [
   {
     slug: "preparing-formal-and-bridal-wear",
     title: "How to Prepare Wedding Dresses and Formal Wear for Professional Cleaning",
-    seoTitle: "Preparing Wedding Dresses & Formal Wear for Cleaning | Surrey BC",
+    seoTitle: "Preparing Wedding Dresses & Formal Wear for Cleaning",
     seoDescription:
       "What to check before bringing a wedding dress, evening gown or formal suit for cleaning in South Surrey and Surrey, BC.",
     eyebrow: "GARMENT CARE GUIDE · OCCASIONS",
@@ -189,7 +189,7 @@ export const guides: GarmentGuide[] = [
   {
     slug: "cleaning-and-storing-quilts-comforters",
     title: "How to Clean and Store Quilts, Comforters, and Blankets Properly",
-    seoTitle: "How to Clean & Store Quilts & Comforters | South Surrey, BC",
+    seoTitle: "Clean & Store Quilts & Comforters | South Surrey",
     seoDescription:
       "Practical advice for refreshing bulky comforters, duvets, quilts and blankets and storing bedding cleanly between seasons in South Surrey.",
     eyebrow: "GARMENT CARE GUIDE · HOUSEHOLD",
