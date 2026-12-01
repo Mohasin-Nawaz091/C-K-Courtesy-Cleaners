@@ -1,6 +1,6 @@
 # C&K Courtesy Cleaners website
 
-A multi-page Next.js website for **C&K Courtesy Cleaners** in South Surrey, BC.
+A multi-page Next.js website starter for C&K Courtesy Cleaners.
 
 ## Requirements
 - Node.js 20.9+
@@ -17,28 +17,19 @@ Open http://localhost:3000.
 ```bash
 npm run typecheck
 npm run build
+npm start
 ```
 
-## Google Search Console & Analytics Setup
-1. Copy `.env.example` to `.env.local` (or add repository secrets/variables in GitHub Actions).
-2. **Google Search Console verification**:
-   - In Google Search Console, choose **Add property** -> **URL prefix** (`https://ckcourtesycleaners.ca/`) or **Domain**.
-   - Select the **HTML tag** verification method and copy only the `content="..."` token value.
-   - Set `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=<your-token>` in `.env.local` and your hosting environment, then rebuild and deploy.
-   - After verification succeeds, submit `https://ckcourtesycleaners.ca/sitemap.xml` under **Indexing -> Sitemaps**.
-3. **Google Analytics 4 (optional)**:
-   - Once approved by business ownership and documented in the Privacy Policy, set `NEXT_PUBLIC_GA_MEASUREMENT_ID=G-XXXXXXXXXX`.
-
 ## Before launch
-1. Replace the illustrative Unsplash photography with approved C&K photographs (stored under `public/images/` with descriptive filenames).
-2. Confirm current services, opening hours (`Monday–Friday 8:00 AM–6:00 PM`, `Saturday 10:00 AM–2:00 PM` vs. historical listings), contact details and management-approved company history.
-3. Verify the official social profile URLs in `src/lib/business.ts` (`socials` and `confirmedSocials`).
-4. Replace `reviewsUrl` in `src/lib/business.ts` with the verified Google Business Profile review URL and confirm featured customer testimonials.
-5. Configure a production contact-form delivery service if re-enabling the contact form on `/contact`.
-6. Confirm legal/privacy requirements and finalize `/privacy-policy`.
-7. Verify canonical domain (`https://ckcourtesycleaners.ca`) and configure 301 redirects from any legacy URLs before launch.
+1. Replace the illustrative photography with approved C&K photographs.
+2. Confirm current services, opening hours, contact details and management-approved company history.
+3. Add the existing official logo at `public/ck-logo.svg` (or update the header to use the supplied asset).
+4. Replace the Google review link placeholder with the correct Google Business Profile review URL.
+5. Configure a production contact-form delivery service. The current form opens the visitor's email application as a no-backend fallback.
+6. Confirm legal/privacy requirements and add the final privacy policy.
+7. Verify the canonical domain and redirect legacy URLs before deployment.
 
 ## Notes
-- No fabricated reviews, opening hours, prices, or unsupported environmental/award claims are included in Schema.org structured data.
+- No customer reviews, ratings, opening hours, prices or service guarantees are fabricated.
 - Photography currently uses remote Unsplash images as temporary visual placeholders, not photographs of C&K's premises or work.
-- See `SEO_AUDIT_REPORT.md` for the full keyword map, technical SEO audit, and pre-launch checklist.
+- Some service routes are included as proposed content structure; management must confirm current availability before publishing.

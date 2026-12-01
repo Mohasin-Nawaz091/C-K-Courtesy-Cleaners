@@ -12,60 +12,45 @@ import logoImg from "../../assets/logo.png";
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const hasSocials = Boolean(
-    business.socials.facebook ||
-      business.socials.instagram ||
-      business.socials.tiktok
-  );
 
   return (
     <>
       <div className="topline">
         <div className="container topline-inner">
           <div className="topline-left">
-            <span className="topline-tagline">Dry cleaning &amp; wet cleaning in South Surrey, BC</span>
+            <span className="topline-tagline">Thoughtful garment care in South Surrey</span>
           </div>
           <div className="topline-right">
-            {hasSocials && (
-              <>
-                <div className="topline-socials" aria-label="Social media">
-                  {business.socials.facebook && (
-                    <a
-                      href={business.socials.facebook}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="Follow C&K Courtesy Cleaners on Facebook"
-                      className="topline-social-link"
-                    >
-                      <Facebook size={14} />
-                    </a>
-                  )}
-                  {business.socials.instagram && (
-                    <a
-                      href={business.socials.instagram}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="Follow C&K Courtesy Cleaners on Instagram"
-                      className="topline-social-link"
-                    >
-                      <Instagram size={14} />
-                    </a>
-                  )}
-                  {business.socials.tiktok && (
-                    <a
-                      href={business.socials.tiktok}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="Follow C&K Courtesy Cleaners on TikTok"
-                      className="topline-social-link"
-                    >
-                      <TikTok size={14} />
-                    </a>
-                  )}
-                </div>
-                <span className="topline-divider" aria-hidden="true" />
-              </>
-            )}
+            <div className="topline-socials" aria-label="Social media">
+              <a
+                href={business.socials.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow C&K Courtesy Cleaners on Facebook"
+                className="topline-social-link"
+              >
+                <Facebook size={14} />
+              </a>
+              <a
+                href={business.socials.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow C&K Courtesy Cleaners on Instagram"
+                className="topline-social-link"
+              >
+                <Instagram size={14} />
+              </a>
+              <a
+                href={business.socials.tiktok}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow C&K Courtesy Cleaners on TikTok"
+                className="topline-social-link"
+              >
+                <TikTok size={14} />
+              </a>
+            </div>
+            <span className="topline-divider" aria-hidden="true" />
             <a href={`tel:${business.phoneLink}`} className="topline-phone">
               <Phone size={14} /> {business.phoneDisplay}
             </a>
@@ -77,7 +62,7 @@ export function Header() {
           <Link href="/" className="brand" aria-label="C&K Courtesy Cleaners home" onClick={() => setOpen(false)}>
             <Image
               src={logoImg}
-              alt="C&K Courtesy Cleaners logo"
+              alt="C&K Courtesy Cleaners"
               width={192}
               height={48}
               priority
