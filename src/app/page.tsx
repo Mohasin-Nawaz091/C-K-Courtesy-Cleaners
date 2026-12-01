@@ -39,7 +39,7 @@ export default function HomePage() {
       <section className="services-section section-pad">
         <div className="container">
           <div className="section-topline"><span className="eyebrow">WHAT WE CARE FOR</span><Link href="/services" className="underlined-link">View all services <ArrowUpRight size={16} /></Link></div>
-          <SectionHeading eyebrow="THE C&K APPROACH" title="Care for the pieces that make a day." description="From everyday wardrobe staples to special pieces and household textiles, explore the types of care you can ask our team about." />
+          <SectionHeading eyebrow="THE C&K APPROACH" title="Care for the pieces that make a day." description="From everyday wardrobe staples to special pieces, household items, comforters and blankets, explore the types of care you can ask our team about." />
           <div className="service-grid">
             {services.slice(0, 3).map((service, i) => <ServiceCard key={service.slug} service={service} index={i} />)}
           </div>

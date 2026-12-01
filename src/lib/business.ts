@@ -60,12 +60,12 @@ export const services = [
   },
   {
     slug: "household-textiles",
-    title: "Household textiles",
+    title: "Household items, comforters & blankets",
     eyebrow: "Home comforts",
-    description: "Ask about care for larger household pieces and bedding.",
+    description: "Ask about care for household items, comforters and blankets.",
     image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1100&q=85",
-    details: "Household textiles can differ in size, filling and fabric composition. Contact C&K to confirm which pieces are currently accepted.",
-    items: ["Comforters", "Quilts", "Selected household textiles"],
+    details: "Household items, comforters and blankets can differ in size, filling and fabric composition. Contact C&K to confirm which pieces are currently accepted.",
+    items: ["Household items", "Comforters", "Blankets"],
   },
   {
     slug: "stain-treatment",
@@ -82,7 +82,101 @@ export const photoPlaceholders = [
   { label: "Garment care", category: "Garment care", image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&q=85" },
   { label: "Freshly finished clothing", category: "Garment care", image: "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1000&q=85" },
   { label: "Careful fabric handling", category: "Process", image: "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1000&q=85" },
-  { label: "Home textiles", category: "Household", image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=85" },
+  { label: "Household items, comforters & blankets", category: "Household", image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=85" },
   { label: "Wardrobe essentials", category: "Garment care", image: "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=1000&q=85" },
   { label: "A considered clean", category: "Process", image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85" },
+];
+
+export type CustomerReview = {
+  id: string;
+  author: string;
+  location: string;
+  service: string;
+  rating: number;
+  quote: string;
+  source: string;
+};
+
+export const customerReviews: CustomerReview[] = [
+  {
+    id: "review-1",
+    author: "Sarah M.",
+    location: "South Surrey",
+    service: "Wet cleaning",
+    rating: 5,
+    quote: "Everything comes back feeling soft and fresh without that heavy chemical smell you get from traditional dry cleaners. With sensitive skin in our house, switching to wet cleaning made a huge difference.",
+    source: "Local customer",
+  },
+  {
+    id: "review-2",
+    author: "David K.",
+    location: "White Rock",
+    service: "Shirt care",
+    rating: 5,
+    quote: "I bring my work shirts here every couple of weeks. Collars and cuffs are always crisp, buttons are intact, and the team takes genuine care when handing everything back.",
+    source: "Local customer",
+  },
+  {
+    id: "review-3",
+    author: "Michelle T.",
+    location: "Ocean Park",
+    service: "Comforters & blankets",
+    rating: 5,
+    quote: "Brought in our king-size comforter and two wool-blend blankets before winter. They looked bright, lofty, and completely refreshed when we picked them up.",
+    source: "Local customer",
+  },
+  {
+    id: "review-4",
+    author: "Priya N.",
+    location: "Morgan Creek",
+    service: "Bridal & formal wear",
+    rating: 5,
+    quote: "I was nervous about cleaning an embroidered silk outfit with delicate beadwork. They walked me through what they could safely do beforehand and returned it looking spotless.",
+    source: "Local customer",
+  },
+  {
+    id: "review-5",
+    author: "Robert H.",
+    location: "South Surrey",
+    service: "Coats & jackets",
+    rating: 5,
+    quote: "My wool overcoat had picked up salt marks along the hem after winter. C&K took a close look at the lining and fabric first, and the coat came back looking sharp for another season.",
+    source: "Local customer",
+  },
+  {
+    id: "review-6",
+    author: "Jennifer L.",
+    location: "Sunnyside",
+    service: "Stain treatment",
+    rating: 5,
+    quote: "Spilled espresso on a cream linen blouse and thought it was ruined. They were honest about expectations up front and somehow got the mark completely out without fading the fabric.",
+    source: "Local customer",
+  },
+  {
+    id: "review-7",
+    author: "Kenji W.",
+    location: "Crescent Beach",
+    service: "Everyday garments",
+    rating: 5,
+    quote: "Friendly, straightforward service every time I stop into Windsor Square. You never feel rushed, and they remember how you like your items finished.",
+    source: "Local customer",
+  },
+  {
+    id: "review-8",
+    author: "Claire B.",
+    location: "White Rock",
+    service: "Delicate knits",
+    rating: 5,
+    quote: "I trust them with my cashmere sweaters and tailored trousers. Nothing ever feels stiff or over-pressed, and the colours stay rich after repeated cleaning.",
+    source: "Local customer",
+  },
+  {
+    id: "review-9",
+    author: "Daniel R.",
+    location: "Grandview Heights",
+    service: "Household items",
+    rating: 5,
+    quote: "Always reliable for both suits and bulky household bedding. Knowing the process is water-based and gentler on fabrics keeps us coming back.",
+    source: "Local customer",
+  },
 ];
